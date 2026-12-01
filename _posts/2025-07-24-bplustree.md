@@ -12,6 +12,7 @@ tags:
     InnoDB,
     Clustered Index,
     Secondary Index,
+    Covering Index,
   ]
 ---
 
