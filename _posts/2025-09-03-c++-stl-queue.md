@@ -3,7 +3,7 @@ title: "[C++] STL queue"
 date: 2025-09-03 19:10:00 +0900
 last_mod: 2025-09-05
 categories: [C++]
-tags: [C++, STL, queue, priority_queue, 백준, 1158번, 2075번]
+tags: [C++, STL, queue, priority_queue, 템플릿, 자료구조, 백준, 1158번, 2075번]
 ---
 
 C++ STL의 queue는 **먼저 들어온 원소가 가장 먼저 나가는 FIFO(First In, First Out) 구조를 구현한 컨테이너 어댑터(container adapter)** 이다.<br>

@@ -3,7 +3,7 @@ title: "[C++] STL deque"
 date: 2026-01-08 18:20:00 +0900
 last_mod: 2026-01-08
 categories: [C++]
-tags: [C++, STL, deque, 백준, 2346번]
+tags: [C++, STL, deque, 템플릿, 자료구조, 백준, 2346번]
 ---
 
 C++ STL의 **deque** 은 **양쪽 끝에서 삽입과 삭제가 모두 가능한 컨테이너** 이다.
@@ -40,16 +40,16 @@ deque<int> dq;
 
 ## 주요 멤버 함수
 
-| 함수명                | 설명              |
-| -------------------- | ---------------- |
-| push_back(val)       | 뒤에 요소 추가     |
-| push_front(val)      | 앞에 요소 추가     |
-| pop_back()           | 뒤 요소 제거       |
-| pop_front()          | 앞 요소 제거       |
-| front() / back()     | 앞 / 뒤 요소 반환  |
-| size()               | 요소 개수 반환     |
-| empty()              | 비어 있는지 확인   |
-| operator[]           | 인덱스 기반 접근   |
+| 함수명           | 설명              |
+| ---------------- | ----------------- |
+| push_back(val)   | 뒤에 요소 추가    |
+| push_front(val)  | 앞에 요소 추가    |
+| pop_back()       | 뒤 요소 제거      |
+| pop_front()      | 앞 요소 제거      |
+| front() / back() | 앞 / 뒤 요소 반환 |
+| size()           | 요소 개수 반환    |
+| empty()          | 비어 있는지 확인  |
+| operator[]       | 인덱스 기반 접근  |
 
 ## 예시 코드
 

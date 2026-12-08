@@ -3,7 +3,7 @@ title: "[C++] STL vector"
 date: 2025-07-25 14:10:00 +0900
 last_mod: 2025-07-25
 categories: [C++]
-tags: [C++, STL, vector]
+tags: [C++, STL, vector, 템플릿, 자료구조]
 ---
 
 ## STL

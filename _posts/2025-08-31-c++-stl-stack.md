@@ -3,7 +3,7 @@ title: "[C++] STL stack"
 date: 2025-08-31 00:30:00 +0900
 last_mod: 2025-08-31
 categories: [C++]
-tags: [C++, STL, stack, 백준, 10799번]
+tags: [C++, STL, stack, 템플릿, 자료구조, 백준, 10799번]
 ---
 
 C++ STL의 stack은 **나중에 들어온 원소가 가장 먼저 나가는 LIFO(Last In, First Out) 구조를 구현한 컨테이너 어댑터(container adapter)** 이다.<br>

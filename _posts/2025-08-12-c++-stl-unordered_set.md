@@ -3,7 +3,7 @@ title: "[C++] STL unordered_set"
 date: 2025-08-12 17:53:00 +0900
 last_mod: 2025-08-12
 categories: [C++]
-tags: [C++, STL, unordered_set]
+tags: [C++, STL, unordered_set, 템플릿, 자료구조]
 ---
 
 C++ STL의 unordered_set은 중복되지 않는 원소들을 저장하는 해시 기반 컨테이너이다. 다만, 이름 그대로 순서를 보장하지는 않는다.
